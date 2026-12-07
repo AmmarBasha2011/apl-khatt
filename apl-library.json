@@ -1,0 +1,20 @@
+{
+  "name": "khatt",
+  "package": "khatt",
+  "version": "1.0.0",
+  "title": "مكتبة khatt — مكتبة khatt للغة APL للغة APL",
+  "description": "مكتبة khatt للغة APL. كلمات عربية للغة APL تلف حزمة khatt.",
+  "entry": "khatt_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "khatt"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "khatt"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-khatt"
+}
