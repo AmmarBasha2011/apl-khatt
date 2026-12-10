@@ -3,7 +3,7 @@
  "package": "khatt",
  "version": "1.0.0",
  "title": "مكتبة khatt للغة APL",
- "description": "مكتبة khatt للغة APL. كلمات عربية للغة APL تلف حزمة khatt.",
+ "description": "معالجة النص العربي على الصور والفيديو بأسماء عربية: عربيزي وفنون الطرفية.",
  "entry": "khatt_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
